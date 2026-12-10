@@ -1,0 +1,44 @@
+{
+  "combined": {
+    "tp": 189,
+    "fp": 2,
+    "fn": 0,
+    "precision": 0.9895287958115183,
+    "recall": 1.0
+  },
+  "bursts": {
+    "tp": 180,
+    "fp": 2,
+    "fn": 0,
+    "precision": 0.989010989010989,
+    "recall": 1.0
+  },
+  "signatures": {
+    "tp": 9,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0
+  },
+  "false_positives": [
+    25106,
+    68140
+  ],
+  "false_negatives": [],
+  "false_positive_records": [
+    {
+      "line": 25106,
+      "timestamp": "2026-03-01T21:55:20",
+      "process": "systemd",
+      "event_type": "net_conn",
+      "details": "dst=192.168.209.198:62939 proto=udp"
+    },
+    {
+      "line": 68140,
+      "timestamp": "2026-03-02T21:44:52",
+      "process": "postgres",
+      "event_type": "login",
+      "details": "user=user_7949 ip=10.0.138.61"
+    }
+  ]
+}

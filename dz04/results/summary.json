@@ -1,0 +1,11 @@
+{
+  "resumes": 2000,
+  "vacancies": 2000,
+  "dimensions": 24,
+  "k": 10,
+  "exact_relevant_returned": 20000,
+  "exact_returned": 20000,
+  "exact_precision_against_clusters": 1.0,
+  "mean_ground_truth_cluster_size": 250.254,
+  "reference_ranking_sample": 20
+}

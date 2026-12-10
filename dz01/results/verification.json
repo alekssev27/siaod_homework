@@ -1,0 +1,147 @@
+{
+  "variant": 17,
+  "seed": 47,
+  "recursion_limit": 1000,
+  "results": {
+    "original": {
+      "examples": {
+        "empty": {
+          "ordered": true,
+          "permutation": true,
+          "matches_sorted": true,
+          "input_preserved": true
+        },
+        "singleton": {
+          "ordered": true,
+          "permutation": true,
+          "matches_sorted": true,
+          "input_preserved": true
+        },
+        "two": {
+          "ordered": true,
+          "permutation": true,
+          "matches_sorted": true,
+          "input_preserved": true
+        },
+        "two_equal": {
+          "ordered": true,
+          "permutation": false,
+          "matches_sorted": false,
+          "input_preserved": true
+        },
+        "equal": {
+          "ordered": true,
+          "permutation": false,
+          "matches_sorted": false,
+          "input_preserved": true
+        },
+        "ordered": {
+          "ordered": true,
+          "permutation": true,
+          "matches_sorted": true,
+          "input_preserved": true
+        },
+        "reversed": {
+          "ordered": true,
+          "permutation": true,
+          "matches_sorted": true,
+          "input_preserved": true
+        },
+        "random_mixed": {
+          "ordered": true,
+          "permutation": false,
+          "matches_sorted": false,
+          "input_preserved": true
+        }
+      },
+      "random_cases": 500,
+      "random_failed": 476,
+      "random_failure_counts": {
+        "matches_sorted": 476,
+        "permutation": 476
+      },
+      "counterexample": {
+        "input": [
+          0,
+          0
+        ],
+        "output": [
+          0
+        ],
+        "expected": [
+          0,
+          0
+        ]
+      }
+    },
+    "fixed": {
+      "examples": {
+        "empty": {
+          "ordered": true,
+          "permutation": true,
+          "matches_sorted": true,
+          "input_preserved": true
+        },
+        "singleton": {
+          "ordered": true,
+          "permutation": true,
+          "matches_sorted": true,
+          "input_preserved": true
+        },
+        "two": {
+          "ordered": true,
+          "permutation": true,
+          "matches_sorted": true,
+          "input_preserved": true
+        },
+        "two_equal": {
+          "ordered": true,
+          "permutation": true,
+          "matches_sorted": true,
+          "input_preserved": true
+        },
+        "equal": {
+          "ordered": true,
+          "permutation": true,
+          "matches_sorted": true,
+          "input_preserved": true
+        },
+        "ordered": {
+          "ordered": true,
+          "permutation": true,
+          "matches_sorted": true,
+          "input_preserved": true
+        },
+        "reversed": {
+          "ordered": true,
+          "permutation": true,
+          "matches_sorted": true,
+          "input_preserved": true
+        },
+        "random_mixed": {
+          "ordered": true,
+          "permutation": true,
+          "matches_sorted": true,
+          "input_preserved": true
+        }
+      },
+      "random_cases": 500,
+      "random_failed": 0,
+      "random_failure_counts": {},
+      "counterexample": {
+        "input": [
+          0,
+          0
+        ],
+        "output": [
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0
+        ]
+      }
+    }
+  }
+}
